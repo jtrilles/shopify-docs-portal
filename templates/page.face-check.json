@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Build with a face search API",
+        "widget": "both"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
